@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey there, I'm BPMann852 🔧
 
-<!--
-**BPMann852/BPMann852** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer. Turning coffee into commits.
 
-Here are some ideas to get you started:
+> Hi all! I'm a DevOps engineer who enjoys dogs. Building things with Julia. Native Catalan, conversational French. Getting better at PHP. 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly automation, web performance and CLI design.
+
+**Any fun fact?**
+I once fixed a bug by deleting code.
+
+**What do you do?**
+I'm a build engineer. Learning by breaking. Based in Cork Ireland.
+
+**What do you work with?**
+`HTML & CSS` · `Swift` · `JavaScript` · `C` · `SQL`.
+
+_Have a good one!_
